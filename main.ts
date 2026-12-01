@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "v38.0: Fixed nothing. Known issue: still wakes at 3 a.m. to replay a conversation from 2019. Workaround: none. Status: won't fix.";
+  "v38.1: No fixes. Known issue: wakes at 3 a.m. to replay a 2019 conversation word for word. Workaround: none found in 7 years. Status: won't fix, can't fix.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
